@@ -1,0 +1,58 @@
+export const PROJECTS = [
+  {
+    id: 1,
+    title: "YeneApp",
+    category: "Web App",
+    year: "2024",
+    color: "#4A90E2",
+    description: "Personal finance tracker with ML-powered insights.",
+    tech: ["React", "Node.js", "PostgreSQL"],
+  },
+  {
+    id: 2,
+    title: "StudentMan",
+    category: "E-Commerce",
+    year: "2023",
+    color: "#27AE60",
+    description: "Student management system for educational institutions.",
+    tech: ["Next.js", "Stripe", "MongoDB"],
+  },
+  {
+    id: 3,
+    title: "Pulse CRM",
+    category: "Dashboard",
+    year: "2023",
+    color: "#E2407B",
+    description: "Sales CRM dashboard with real-time analytics.",
+    tech: ["React", "D3.js", "Express"],
+  },
+  {
+    id: 4,
+    title: "StudyPal",
+    category: "Mobile",
+    year: "2023",
+    color: "#F5A623",
+    description: "AI study companion app for students.",
+    tech: ["React Native", "GPT-4", "Firebase"],
+  },
+  {
+    id: 5,
+    title: "ShipFast",
+    category: "Web App",
+    year: "2022",
+    color: "#9B59B6",
+    description: "Logistics management platform for SMBs.",
+    tech: ["Vue.js", "Python", "PostgreSQL"],
+  },
+  {
+    id: 6,
+    title: "HealthHub",
+    category: "Dashboard",
+    year: "2022",
+    color: "#1ABC9C",
+    description: "Patient management dashboard for clinics.",
+    tech: ["React", "TypeScript", "GraphQL"],
+  },
+];
+
+export const PROJECT_CATEGORIES = ["All", "Web App", "E-Commerce", "Dashboard", "Mobile"];

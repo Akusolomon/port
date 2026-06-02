@@ -1,0 +1,124 @@
+/* ─── Services Page ─── */
+.services-page__intro {
+  text-align: center;
+  margin-bottom: 72px;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-bottom: 64px;
+}
+
+/* ─── Service Card ─── */
+.service-card {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 36px;
+  cursor: pointer;
+  transition: background 0.25s, border-color 0.25s;
+}
+
+.service-card:hover {
+  border-color: var(--muted);
+}
+
+.service-card--active {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+}
+
+.service-card__top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 20px;
+}
+
+.service-card__icon {
+  font-size: 28px;
+  color: var(--accent);
+}
+
+.service-card__number {
+  font-family: 'DM Mono', monospace;
+  font-size: 12px;
+  color: var(--muted);
+  letter-spacing: 2px;
+}
+
+.service-card__title {
+  font-family: 'Playfair Display', serif;
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.service-card__desc {
+  font-size: 14px;
+  color: var(--muted);
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+/* ─── Expanded Features ─── */
+.service-card__features {
+  animation: fadeUp 0.3s ease both;
+  margin-bottom: 20px;
+}
+
+.service-card__feature-item {
+  font-size: 14px;
+  padding: 6px 0;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.service-card__feature-arrow {
+  color: var(--accent);
+}
+
+/* ─── Card Footer ─── */
+.service-card__footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 8px;
+}
+
+.service-card__price {
+  font-family: 'DM Mono', monospace;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--accent);
+}
+
+.service-card__toggle-hint {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+/* ─── CTA Banner ─── */
+.services-cta {
+  text-align: center;
+  padding: 48px;
+  background: var(--surface);
+  border-radius: 20px;
+  border: 1px solid var(--border);
+}
+
+.services-cta__title {
+  font-family: 'Playfair Display', serif;
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.services-cta__sub {
+  color: var(--muted);
+  margin-bottom: 28px;
+}
